@@ -21,7 +21,7 @@ def create_card(username: str, role: str, stack: list[str]) -> str:
 
 if __name__ == "__main__":
     user_card = create_card(
-        username="NewDev", 
+        username="dullolll", 
         role="Fullstack Student", 
         stack=["Python", "Git", "VS Code"]
     )
