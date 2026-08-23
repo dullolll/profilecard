@@ -1,7 +1,7 @@
 import datetime
 
 def create_card(username: str, role: str, stack: list[str]) -> str:
-    """Генерирует аккуратную профильную карточку в консоли."""
+    """карта в консоли"""
     date_str = datetime.date.today().strftime("%B %Y")
     stack_str = " • ".join(stack)
     
